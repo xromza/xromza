@@ -1,20 +1,44 @@
-![](./avatar3.gif)
+<div align="center">
+  <img src="./avatar3.gif" width="150" height="150" alt="Avatar" />
 
-## ▫️Full-Stack Developer▫️
+  # Full-Stack Developer
 
-### 🔴 Stack: C++, Python, Java, CSS, HTML, JavaScript, SQL 🔴
+  <p align="center">
+    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+    <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  </p>
+</div>
 
-<!--
-**xromza/xromza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🚀 Обо мне
+Я занимаюсь разработкой комплексных систем: от высокопроизводительного кода на **C++** до современных веб-интерфейсов на **Next.js**. Мой фокус сейчас — создание надежного Backend на **Spring Boot** и автоматизация инфраструктуры.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Технологический стек
+
+| Направление | Инструменты |
+| :--- | :--- |
+| **Frontend** | Next.js, React, JavaScript, HTML5, CSS3 |
+| **Backend** | Spring Boot (Java), Python, C++ |
+| **Database** | PostgreSQL, SQL |
+| **DevOps** | Docker, Docker Compose, Настройка серверов |
+
+---
+
+### ⚙️ Инфраструктура и DevOps
+* 🐳 **Containerization:** Упаковка приложений в Docker.
+* 🛠 **Orchestration:** Развертывание многоконтейнерных сред через Docker Compose.
+* 🌐 **Server Ops:** Конфигурация и администрирование серверов для продакшн-решений.
+
+---
+
+### 📫 Как со мной связаться
+* [Telegram](xromza.t.me)
+* **Email:** `xxxromza@gmail.com`
+
+---
+<p align="center">
+  <i>"Code is poetry, but deployment is a symphony."</i>
+</p>
