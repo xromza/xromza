@@ -21,9 +21,9 @@
 | Направление | Инструменты |
 | :--- | :--- |
 | **Frontend** | Next.js, React, JavaScript, HTML5, CSS3 |
-| **Backend** | Spring Boot (Java), Python, C++ |
+| **Backend** | Spring Boot (Java), Go, C++ |
 | **Database** | PostgreSQL, SQL |
-| **DevOps** | Docker, Docker Compose, Настройка серверов |
+| **DevOps** | Docker, Docker Compose, Администрирование Linux |
 
 ---
 
