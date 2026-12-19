@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="320" viewBox="0 0 1120 320">
+<title>xromza · Kirill Petrov · Java Backend</title>
+<defs>
+<radialGradient id="sky" cx="80%" cy="48%" r="66%"><stop stop-color="#062978"/><stop offset=".54" stop-color="#061636"/><stop offset="1" stop-color="#040916"/></radialGradient>
+<linearGradient id="face" x2="1" y2=".6"><stop stop-color="#127dff"/><stop offset="1" stop-color="#0021ac"/></linearGradient>
+<linearGradient id="lid" x2=".8" y2="1"><stop stop-color="#60dcff"/><stop offset=".55" stop-color="#086aff"/><stop offset="1" stop-color="#0036ea"/></linearGradient>
+<pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse"><path d="M0 0L80 40M0 40L80 0" fill="none" stroke="#1b67df" opacity=".21"/></pattern>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0" offset=".44"/><stop stop-color="white" offset=".84"/></linearGradient>
+<mask id="cut"><rect width="1120" height="320" fill="url(#fade)"/></mask>
+<g id="unit" stroke-width="2" stroke-linejoin="round">
+<path d="M-104 0V30L0 82V52Z" fill="url(#face)" stroke="#339fff"/>
+<path d="M0 52V82L104 30V0Z" fill="#041a67" stroke="#1159f9"/>
+<path d="M-104 0L0 -52L104 0L0 52Z" fill="url(#lid)" stroke="#6dcfff"/>
+<path d="M-104 0L0 52L104 0" stroke="#abedff" fill="none"/>
+<g transform="matrix(1 .5 0 1 -94 13)" fill="#bffaff"><rect width="6" height="6"/><rect x="11" width="6" height="6"/><rect x="22" width="6" height="6" fill="#46baff"/><rect x="49" width="34" height="6" fill="#001b8b"/></g>
+<path d="M18 52v13M26 48v13M34 44v13M42 40v13M50 36v13M58 32v13M66 28v13M74 24v13M82 20v13M90 16v13" stroke="#0b52ee" stroke-width="4"/>
+</g></defs>
+<rect width="1120" height="320" rx="18" fill="url(#sky)"/>
+<rect width="1120" height="320" rx="18" fill="url(#grid)" mask="url(#cut)"/>
+<g fill="none" stroke="#1262fe" stroke-width="2"><path d="M874 190L692 281H570M901 200L699 301H634M970 210L1084 267H1120M958 94L1066 40H1120M826 102L690 34H577M802 110L710 64H640"/><path stroke="#52caff" d="M746 254L692 281H663M1024 61L1066 40H1090M730 74L710 64H686"/></g>
+<g fill="#4abaff"><rect x="566" y="277" width="8" height="8" opacity="0.5"/><rect x="630" y="297" width="8" height="8" opacity="1"/><rect x="573" y="30" width="8" height="8" opacity="1"/><rect x="636" y="60" width="8" height="8" opacity="0.5"/><rect x="1060" y="160" width="8" height="8" opacity="1"/><rect x="758" y="182" width="8" height="8" opacity="1"/><rect x="707" y="142" width="8" height="8" opacity="0.5"/><rect x="1006" y="63" width="8" height="8" opacity="1"/><rect x="1048" y="218" width="8" height="8" opacity="1"/><rect x="787" y="36" width="8" height="8" opacity="0.5"/><rect x="670" y="215" width="8" height="8" opacity="1"/><rect x="978" y="291" width="8" height="8" opacity="1"/><rect x="1081" y="99" width="8" height="8" opacity="0.5"/><rect x="738" y="109" width="8" height="8" opacity="1"/><rect x="1028" y="187" width="8" height="8" opacity="1"/><rect x="696" y="235" width="8" height="8" opacity="0.5"/></g>
+<g transform="translate(900 95)">
+<path d="M-116 132L0 190L116 132L0 74Z" fill="#0043ed" opacity=".4"/>
+<use xlink:href="#unit" y="98"/><use xlink:href="#unit" y="49"/><use xlink:href="#unit"/>
+<g transform="matrix(1 .5 -1 .5 0 0)" fill="#e1fcff"><path d="M-25 -25h10v10h-10ZM15 -25h10v10h-10Z"/><path d="M-15 -15h10v10h-10ZM5 -15h10v10h-10Z"/><path d="M-5 -5h10v10h-10ZM-5 -5h10v10h-10Z"/><path d="M5 5h10v10h-10ZM-15 5h10v10h-10Z"/><path d="M15 15h10v10h-10ZM-25 15h10v10h-10Z"/></g></g>
+<g transform="translate(-36 -212) scale(.54)">
+<defs>
+<linearGradient id="blue" x1="0" x2="0" y1="0" y2="1">
+<stop stop-color="#1b76ff"/><stop offset=".045" stop-color="#0557fa"/><stop offset=".15" stop-color="#0043f6"/><stop offset=".31" stop-color="#003ce9"/><stop offset=".45" stop-color="#003dec"/><stop offset=".66" stop-color="#0047f7"/><stop offset=".95" stop-color="#0059fa"/><stop offset="1" stop-color="#0065ff"/>
+</linearGradient>
+<linearGradient id="tile" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#1886ff"/><stop offset=".3" stop-color="#0065ff"/><stop offset=".8" stop-color="#005bf8"/><stop offset="1" stop-color="#0075ff"/></linearGradient>
+<g id="mark" fill-rule="evenodd" stroke-linejoin="round">
+<path id="x" d="M173.6 561.6H211L242 600.7 272.3 561.6H308.5L260.5 624.6 310 691.5H271.6L240 649.5 208 691.5H170L220.6 623.5Z"/>
+<path id="r" d="M314.3 691.5V561.6H345.6V581Q364 552 405.9 561.5V591.7L384 591Q346.6 591 346.6 628V691.5Z"/>
+<path id="o" d="M471.6 559.2C511.8 559.2 540.7 588 540.7 627.5S511.8 695.9 471.6 695.9 402.5 667 402.5 627.5 431.4 559.2 471.6 559.2ZM471.6 591C451.5 591 436.5 606 436.5 627.5S451.5 664.2 471.6 664.2 506.5 649 506.5 627.5 491.7 591 471.6 591Z"/>
+<path id="m" d="M547 691.5V561.6H579.5V580C594 551.8 634.5 552.3 648.6 581 658.3 565.1 671.1 559.2 685.3 559.2 715 559.2 732.8 578.6 732.8 607V691.5H697.3V617Q697.3 591.4 675.9 591.4C662 591.4 654.3 600.6 654.3 615.5V691.5H621.5V614Q621.5 591.4 601 591.4C588.4 591.4 580.4 600.3 580.4 615V691.5Z"/>
+<path id="z" d="M742.5 561.6H850V587.7L783.7 663.3H848.3V691.5H740.7V665.4L804.9 590.5H742.5Z"/>
+<path id="a" d="M856.7 602.5C861.6 572.4 884.3 559.2 915.6 559.2Q937 559.2 950.5 568.5V573H989.2V562.5H1002.8V586H993V598.5H979.6V611.2H1009V623.7H991.4V648H1003.1V659.8H991V679.5H963V667.8H950.4V681.2H962V692.2H943V679.2H936.8Q921 695.9 896.8 695.9C869 695.9 850 679.7 850 654.3 850 627.6 869.4 614 897.6 614H948.5C948.5 597.8 938.1 588.6 919 588.6Q895 588.6 890.5 602.5ZM943.8 639.4H902Q883.6 639.4 883.6 653.3C883.6 662.6 891.7 667.3 904.5 667.3Q933.7 667.3 943.8 639.4ZM966 587.5H978.7V599.2H966ZM961 626.1H973.9V638.7H961ZM977.8 647.8H990.6V660.3H977.8Z"/>
+</g>
+<g id="pixels">
+<rect x="962" y="546.5" width="16.7" height="15"/>
+<rect x="995.5" y="535.5" width="17" height="15.5"/>
+<rect x="1074" y="513" width="14" height="12.5"/>
+<rect x="1036" y="546" width="13.7" height="13"/>
+<rect x="1107.7" y="555.8" width="13.7" height="12.7"/>
+<rect x="1018" y="570.6" width="14.7" height="13"/>
+<rect x="1061.7" y="585.6" width="14" height="13"/>
+<rect x="1009.8" y="598.5" width="13.8" height="12"/>
+<rect x="1040.6" y="612.6" width="16.5" height="16.4"/>
+<rect x="1086" y="633.5" width="14" height="12.5"/>
+<rect x="1011" y="633.5" width="13.7" height="12.5"/>
+<rect x="1025" y="657" width="13.2" height="12.4"/>
+<rect x="1054" y="667.5" width="13" height="12.5"/>
+<rect x="1004.3" y="672" width="13.1" height="11.6"/>
+<rect x="985" y="692.6" width="13.5" height="12.3"/>
+</g>
+<g id="silhouette"><use xlink:href="#mark"/><use xlink:href="#pixels"/></g>
+<filter id="blur20" x="-15%" y="-70%" width="130%" height="240%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="20"/></filter>
+<filter id="blur8" x="-15%" y="-70%" width="130%" height="240%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur2" x="-15%" y="-70%" width="130%" height="240%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<g id="glow" stroke-linejoin="round">
+<use xlink:href="#silhouette" fill="#041c51" stroke="#041c51" stroke-width="24" filter="url(#blur20)" opacity=".91"/>
+<use xlink:href="#silhouette" fill="#002091" stroke="#002091" stroke-width="3" filter="url(#blur8)" opacity=".36"/>
+<use xlink:href="#silhouette" fill="#0263f8" filter="url(#blur2)" opacity=".25"/>
+</g>
+<g id="rim" fill="#61bdff" stroke-linejoin="round">
+<use xlink:href="#silhouette" stroke="#227bfe" stroke-width="1.45"/>
+<use xlink:href="#silhouette" y="1.15" fill="#32aaff"/>
+<use xlink:href="#silhouette" y="-1.22"/>
+
+</g>
+<use xlink:href="#mark" fill="url(#blue)"/>
+<use xlink:href="#pixels" fill="url(#tile)"/>
+</g>
+<text xml:space="preserve" x="60" y="228" font-family="DejaVu Sans Mono,monospace" font-size="24" fill="#e4f2ff">Kirill Petrov<tspan fill="#398bff"> / </tspan><tspan fill="#95cfff">Java Backend</tspan></text>
+</svg>
