@@ -1,4 +1,4 @@
-<img src="./assets/xromza.svg" width="100%" alt="xromza — Kirill Petrov / Java Backend">
+<img src="./assets/banner.png" width="100%" alt="xromza — Kirill Petrov / Java Backend">
 
 <p align="center">
   <a href="https://t.me/xromza"><strong>Telegram ↗</strong></a> &nbsp; · &nbsp;
@@ -8,9 +8,9 @@
 
 Я Кирилл. Пишу бэкенд на **Java и Spring Boot**. Начинал с C++ и фулстека. Сейчас больше всего интересуюсь тем, что происходит между сервисами. Например, как принять заказ, если склад временно недоступен, и как потом по трейсам понять, где возникла задержка.
 
-В коммерческих проектах работал с распределёнными системами, Kafka и Kubernetes, настраивал метрики и мониторинг. Код под NDA. Ниже — два моих проекта с разными задачами.
+В коммерческих проектах работал с распределёнными системами, Kafka и Kubernetes, настраивал метрики и мониторинг. Ниже — два моих проекта с разными задачами.
 
-## <img src="./assets/box.svg" width="24" alt=""> [HEKR](https://github.com/xromza/HEKR.tech.microservices)
+## <img src="./assets/box.svg" width="24" style="margin-bottom: -4px" alt=""> [HEKR](https://github.com/xromza/HEKR.tech.microservices)
 
 Интернет-магазин одежды. Начал с [монолита](https://github.com/xromza/HEKR.tech), потом разделил каталог, склад, пользователей и заказы на отдельные сервисы. В репозиториях можно сравнить обе версии.
 
@@ -21,7 +21,7 @@
 
 [Открыть микросервисы ↗](https://github.com/xromza/HEKR.tech.microservices) &nbsp; · &nbsp; [Посмотреть монолит ↗](https://github.com/xromza/HEKR.tech)
 
-## <img src="./assets/graph.svg" width="24" alt=""> GraphVisualizer
+## <img src="./assets/graph.svg" width="24" style="margin-bottom: -4px" alt=""> [GraphVisualizer](https://github.com/xromza/GraphVisualizer)
 
 Пошаговая визуализация **BFS, DFS, алгоритмов Дейкстры и A\***.
 

@@ -1,1 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#1682ff" d="M1 7h4v2h4v2h2v12H9v-2H5v-2H1z"/><path fill="#0648fa" d="M23 7h-4v2h-4v2h-2v12h2v-2h4v-2h4z"/><path fill="#53beff" d="M3 5h4V3h3V1h4v2h3v2h4v2h-5v2H8V7H3z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <title>HEKR</title>
+  <defs>
+    <linearGradient id="top" x1="13" y1="8" x2="46" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f0f7ff"/><stop offset=".22" stop-color="#7eddec"/><stop offset=".49" stop-color="#354caf"/><stop offset=".74" stop-color="#bc8ef3"/><stop offset="1" stop-color="#5a36d5"/>
+    </linearGradient>
+    <linearGradient id="left" x1="9" y1="28" x2="34" y2="53" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9adfff"/><stop offset=".22" stop-color="#3d98df"/><stop offset=".58" stop-color="#151a6d"/><stop offset="1" stop-color="#5126b8"/>
+    </linearGradient>
+    <linearGradient id="right" x1="34" y1="32" x2="55" y2="55" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b8a5fc"/><stop offset=".38" stop-color="#7739d0"/><stop offset=".7" stop-color="#1643a0"/><stop offset="1" stop-color="#111844"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="7" y1="11" x2="55" y2="55" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#edfbff"/><stop offset=".38" stop-color="#6ac8ff"/><stop offset=".65" stop-color="#c59af9"/><stop offset="1" stop-color="#4542a9"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 5 58 20v29L32 62 6 48V20Z" fill="#06091c" stroke="#1b245b" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M32 4 57 18 32 32 7 18Z" fill="url(#top)" stroke="url(#edge)" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M7 18 32 32v27L7 45Z" fill="url(#left)" stroke="url(#edge)" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M32 32 57 18v27L32 59Z" fill="url(#right)" stroke="url(#edge)" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="m18 12 25 14-7 4-25-14Z" fill="#e1e9ff" opacity=".8"/>
+  <path d="m36 30 7-4v9l-7 4Z" fill="#9adfff"/>
+  <path d="m13 38 7 4v5l-7-4Zm9 5 4 2v5l-4-2Z" fill="#77dfff" opacity=".9"/>
+  <path d="m32 32 25-14M32 32v27" stroke="#d7ecff" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M48 9v8m-4-4h8" stroke="#e6ffbd" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
